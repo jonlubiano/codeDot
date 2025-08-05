@@ -1,0 +1,32 @@
+2025/08/04-12:25:55.109 1873 Creating DB /home/guest/.config/google-chrome/Default/IndexedDB/https_monkeytype.com_0.indexeddb.leveldb since it was missing.
+2025/08/04-12:25:55.117 1873 Reusing MANIFEST /home/guest/.config/google-chrome/Default/IndexedDB/https_monkeytype.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/04-12:25:55.134 1875 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/04-12:25:58.253 1875 Level-0 table #5: started
+2025/08/04-12:25:58.256 1875 Level-0 table #5: 3262 bytes OK
+2025/08/04-12:25:58.262 1875 Delete type=0 #3
+2025/08/04-12:25:58.262 1875 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/04-12:26:43.711 1880 Level-0 table #7: started
+2025/08/04-12:26:43.713 1880 Level-0 table #7: 3109 bytes OK
+2025/08/04-12:26:43.717 1880 Delete type=0 #4
+2025/08/04-12:26:43.717 1874 Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/04-12:27:32.799 1873 Level-0 table #9: started
+2025/08/04-12:27:32.801 1873 Level-0 table #9: 2308 bytes OK
+2025/08/04-12:27:32.804 1873 Delete type=0 #6
+2025/08/04-12:27:32.804 1873 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\x05' @ 324 : 1
+2025/08/04-12:27:32.804 1873 Compacting 1@0 + 1@1 files
+2025/08/04-12:27:32.808 1873 Generated table #10@0: 73 keys, 2138 bytes
+2025/08/04-12:27:32.808 1873 Compacted 1@0 + 1@1 files => 2138 bytes
+2025/08/04-12:27:32.811 1873 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/04-12:27:32.811 1873 Delete type=2 #9
+2025/08/04-12:27:32.811 1873 Manual compaction at level-0 from '\x00\x08\x00\x00\x05' @ 324 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/04-12:28:39.977 1875 Level-0 table #12: started
+2025/08/04-12:28:39.980 1875 Level-0 table #12: 2307 bytes OK
+2025/08/04-12:28:39.983 1875 Delete type=2 #7
+2025/08/04-12:28:39.983 1875 Delete type=0 #8
+2025/08/04-12:28:39.983 1873 Manual compaction at level-0 from '\x00\x09\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x09\x00\x00\x05' @ 381 : 1
+2025/08/04-12:28:39.983 1873 Compacting 1@0 + 1@1 files
+2025/08/04-12:28:39.986 1873 Generated table #13@0: 89 keys, 2287 bytes
+2025/08/04-12:28:39.986 1873 Compacted 1@0 + 1@1 files => 2287 bytes
+2025/08/04-12:28:39.989 1873 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/04-12:28:39.989 1873 Delete type=2 #12
+2025/08/04-12:28:39.989 1873 Manual compaction at level-0 from '\x00\x09\x00\x00\x05' @ 381 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at (end)

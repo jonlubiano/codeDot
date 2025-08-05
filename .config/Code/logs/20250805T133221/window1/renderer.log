@@ -1,0 +1,12 @@
+2025-08-05 13:32:22.424 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-05 13:32:22.434 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-05 13:32:22.434 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-08-05 13:32:22.663 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-08-05 13:32:22.774 [info] Started local extension host with pid 5061.
+2025-08-05 13:32:22.805 [info] Started initializing default profile extensions in extensions installation folder. file:///home/guest/.vscode/extensions
+2025-08-05 13:32:22.927 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/guest/.vscode/extensions
+2025-08-05 13:32:23.300 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-08-05 13:32:25.693 [info] [perf] Render performance baseline is 18ms
+2025-08-05 13:33:48.705 [info] Registering remote coding agent: GitHub Copilot coding agent (githubpr.remoteAgent)
+2025-08-05 13:33:49.063 [error] [Extension Host] (node:5061) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)

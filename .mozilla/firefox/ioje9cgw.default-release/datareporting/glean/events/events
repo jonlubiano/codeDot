@@ -1,0 +1,2 @@
+{"timestamp":22471697,"category":"serp","name":"abandonment","extra":{"impression_id":"a48f321d-04bc-4d22-b148-ef1149b76865","reason":"window_close","glean_timestamp":"1754298945707"}}
+{"timestamp":22471750,"category":"doh","name":"state_shutdown","extra":{"value":"null","glean_timestamp":"1754298945760"}}

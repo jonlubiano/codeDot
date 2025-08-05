@@ -1,0 +1,444 @@
+{
+  "Packages": [
+    {
+      "AssetId": "fa000000002",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Translator"
+        }
+      ],
+      "Version": "2.0.2503.13002",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-03-14T17:37:18.737"
+    },
+    {
+      "AssetId": "fa000000006",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Copilot"
+        }
+      ],
+      "Version": "1.0.2406.19002",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2024-06-20T03:57:57.970"
+    },
+    {
+      "AssetId": "fa000000012",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Help"
+        }
+      ],
+      "Version": "1.0.2503.17004",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-03-18T17:27:52.017"
+    },
+    {
+      "AssetId": "fa000000029",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Ideas"
+        }
+      ],
+      "Version": "1.0.1906.25001",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-US",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2019-06-27T16:13:23.797"
+    },
+    {
+      "AssetId": "fa000000051",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Transcribe"
+        }
+      ],
+      "Version": "1.1.2506.30007",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-07-02T10:12:41.983"
+    },
+    {
+      "AssetId": "fa000000059",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "OP Experimentation"
+        }
+      ],
+      "Version": "1.0.2506.13004",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-07-10T05:21:05.023"
+    },
+    {
+      "AssetId": "fa000000074",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Insert Poll"
+        }
+      ],
+      "Version": "1.0.2201.11006",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2022-01-21T19:06:01.710"
+    },
+    {
+      "AssetId": "fa000000085",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Acronyms (Preview)"
+        }
+      ],
+      "Version": "1.0.2105.30008",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2021-06-02T03:53:33.750"
+    },
+    {
+      "AssetId": "fa000000096",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "SDX SSO Web App"
+        }
+      ],
+      "Version": "1.0.2404.23003",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2024-04-24T08:24:52.187"
+    },
+    {
+      "AssetId": "fa000000110",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Office first party apps"
+        }
+      ],
+      "Version": "1.0.0.5",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2024-03-04T07:39:42.470"
+    },
+    {
+      "AssetId": "fa000000111",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Office first party apps sandbox"
+        }
+      ],
+      "Version": "1.0.0.5",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2024-03-04T07:33:46.837"
+    },
+    {
+      "AssetId": "fa000000116",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Translator"
+        }
+      ],
+      "Version": "2.0.2503.11009",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-03-12T16:25:52.277"
+    },
+    {
+      "AssetId": "fa000000125",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Copilot (Preview)"
+        }
+      ],
+      "Version": "1.0.2507.23002",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-07-28T08:07:53.763"
+    },
+    {
+      "AssetId": "fa000000136",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Unified Store"
+        }
+      ],
+      "Version": "1.0.2507.14002",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-07-16T01:45:10.707"
+    },
+    {
+      "AssetId": "fa000000137",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "UDP Dialog"
+        }
+      ],
+      "Version": "1.0.2506.26010",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-07-23T17:27:55.033"
+    },
+    {
+      "AssetId": "fa000000145",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Content Assembly"
+        }
+      ],
+      "Version": "1.0.2507.29004",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-07-30T10:29:15.717"
+    },
+    {
+      "AssetId": "fa000000167",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "Esign Word"
+        }
+      ],
+      "Version": "1.0.2507.24006",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2025-07-25T10:27:48.873"
+    },
+    {
+      "AssetId": "wa104381125",
+      "Titles": [
+        {
+          "Locale": "en-US",
+          "Title": "LinkedIn Resume Assistant"
+        }
+      ],
+      "Version": "1.0.2106.28005",
+      "ReactNativeVersion": "0.0.0.0",
+      "Hosts": [
+        "Document"
+      ],
+      "DefaultLocale": "en-us",
+      "Locales": [
+        "en-us"
+      ],
+      "OnDemand": false,
+      "Targeting": [],
+      "FFN": "033f92d3-bc6d-439a-858a-a17acf70360a",
+      "TimeStampUtc": "2021-08-04T16:32:22.240"
+    }
+  ],
+  "Extensions": {},
+  "SyncId": 638894681557170000,
+  "CacheTtlInSec": 36000.0
+}êÇÒ∞Ó;      hê)@hê)@HzFÅ       ó    O^partitionKey=%28https%2Ccloud.microsoft%29,a,~1754276987FETCH,:https://mrodevicemgr.officeapps.live.com/mrodevicemgrsvc/api/v1/SDXReleaseDataPackages strongly-framed 1 security-info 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 request-method POST response-head HTTP/2 202 
+cache-control: no-cache
+pragma: no-cache
+content-length: 9509
+content-type: application/json; charset=utf-8
+expires: -1
+request-id: d1544d8d-edde-7a29-938b-8a264b3ab628
+x-backendhttpstatus: 202
+access-control-allow-origin: *
+x-aspnet-version: 4.0.30319
+x-proxy-routingcorrectness: 1
+x-msedge-ref: MIRA: d1544d8d-edde-7a29-938b-8a264b3ab628 SI2P153CA0026 2025-08-04T03:30:08.595Z
+alt-svc: ":443";ma=2592000,h3-29=":443";ma=2592000
+x-proxy-backendserverstatus: 202
+x-firsthopcafeefz: SIN
+x-feproxyinfo: SI2P153CA0026.APCP153.PROD.OUTLOOK.COM
+x-feefzinfo: SIN
+x-powered-by: ASP.NET
+x-feserver: SI2P153CA0026
+date: Mon, 04 Aug 2025 03:30:08 GMT
+X-Firefox-Spdy: h2
+ original-response-headers cache-control: no-cache
+pragma: no-cache
+content-length: 9509
+content-type: application/json; charset=utf-8
+expires: -1
+request-id: d1544d8d-edde-7a29-938b-8a264b3ab628
+x-backendhttpstatus: 202
+access-control-allow-origin: *
+x-aspnet-version: 4.0.30319
+x-proxy-routingcorrectness: 1
+x-msedge-ref: MIRA: d1544d8d-edde-7a29-938b-8a264b3ab628 SI2P153CA0026 2025-08-04T03:30:08.595Z
+alt-svc: ":443";ma=2592000,h3-29=":443";ma=2592000
+x-proxy-backendserverstatus: 202
+x-firsthopcafeefz: SIN
+x-feproxyinfo: SI2P153CA0026.APCP153.PROD.OUTLOOK.COM
+x-feefzinfo: SIN
+x-powered-by: ASP.NET
+x-feserver: SI2P153CA0026
+date: Mon, 04 Aug 2025 03:30:08 GMT
+X-Firefox-Spdy: h2
+ ctid 1 net-response-time-onstart 433 net-response-time-onstop 433   %%

@@ -1,0 +1,6 @@
+[2025-08-05 13:33:49.063] Starting Git Graph ...
+[2025-08-05 13:33:49.131] Using git (version: 2.43.0)
+[2025-08-05 13:33:49.135] Started Git Graph - Ready to use!
+[2025-08-05 13:33:49.136] Searching workspace for new repos ...
+[2025-08-05 13:33:49.136] Completed searching workspace for new repos
+[2025-08-05 13:33:49.182] Successfully set Visual Studio Code Context "git-graph:codiconsSupported" to "true"

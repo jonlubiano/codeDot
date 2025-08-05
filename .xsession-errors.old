@@ -1,0 +1,452 @@
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1002/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/guest/.Xauthority
+/etc/X11/Xsession.d/30x11-common_xresources: line 16: has_option: command not found
+/etc/X11/Xsession.d/75dbus_dbus-launch: line 9: has_option: command not found
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+/etc/X11/Xsession.d/90x11-common_ssh-agent: line 9: has_option: command not found
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting XDG_CONFIG_DIRS=/etc/xdg/xdg-cinnamon:/etc/xdg
+dbus-update-activation-environment: setting LANGUAGE=en_PH:en
+dbus-update-activation-environment: setting DESKTOP_SESSION=cinnamon
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PWD=/home/guest
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=cinnamon
+dbus-update-activation-environment: setting LOGNAME=guest
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1002/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting XAUTHORITY=/home/guest/.Xauthority
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm-data/guest
+dbus-update-activation-environment: setting GDM_LANG=en_US
+dbus-update-activation-environment: setting HOME=/home/guest
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LANG=en_PH.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting USER=guest
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1002
+dbus-update-activation-environment: setting GTK3_MODULES=xapp-gtk3-module
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/cinnamon:/usr/share/gnome:/home/guest/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting GDMSESSION=cinnamon
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1002/bus
+dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
+discover_other_daemon: 1discover_other_daemon: 1discover_other_daemon: 1[cinnamon-settings-daemon-smartcard] Failed to start: no suitable smartcard driver could be found
+dbus-daemon[14841]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1002 pid=14823 comm="/usr/bin/csd-keyboard" label="unconfined")
+dbus-daemon[14841]: Successfully activated service 'org.a11y.atspi.Registry'
+/usr/bin/cinnamon-launcher:56: DeprecationWarning: This process (pid=14915) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.cinnamon_pid = os.fork()
+Gjs-Message: 13:19:43.767: Profiler is disabled. Not setting up signals.
+Gjs-Message: 13:19:43.855: JS LOG: About to start Cinnamon (X11 backend)
+Gjs-Message: 13:19:43.875: JS LOG: [LookingGlass/info] Cinnamon.AppSystem.get_default() started in 0 ms
+Gjs-Message: 13:19:43.876: JS LOG: [LookingGlass/info] loading user theme: /usr/share/themes/Mint-Y-Dark-Aqua/cinnamon/cinnamon.css
+Gjs-Message: 13:19:43.884: JS LOG: [LookingGlass/info] added icon directory: /usr/share/themes/Mint-Y-Dark-Aqua/cinnamon
+Gjs-Message: 13:19:43.961: JS LOG: [LookingGlass/info] NetworkManager agent: enabled
+Gjs-Message: 13:19:43.964: JS LOG: [LookingGlass/info] Polkit agent: enabled
+Gjs-Message: 13:19:43.964: JS LOG: [LookingGlass/info] SSH agent: enabled
+Gjs-Message: 13:19:43.967: JS LOG: [LookingGlass/info] loaded at Mon Aug 04 2025 13:19:43 GMT+0800 (Philippine Standard Time)
+Gjs-Message: 13:19:43.967: JS LOG: Cinnamon started at Mon Aug 04 2025 13:19:43 GMT+0800 (Philippine Standard Time)
+Gjs-Message: 13:19:43.972: JS LOG: [LookingGlass/info] ExtensionSystem started in 1 ms
+Gjs-Message: 13:19:43.972: JS LOG: [LookingGlass/info] DeskletManager started in 1 ms
+Gjs-Message: 13:19:43.972: JS LOG: [LookingGlass/info] SearchProviderManager started in 1 ms
+Gjs-Message: 13:19:44.097: JS LOG: [LookingGlass/info] Loaded applet separator@cinnamon.org in 15 ms
+Gjs-Message: 13:19:44.101: JS LOG: [LookingGlass/info] Loaded applet removable-drives@cinnamon.org in 4 ms
+Gjs-Message: 13:19:44.102: JS LOG: [LookingGlass/info] Role locked: tray
+Gjs-Message: 13:19:44.103: JS LOG: [LookingGlass/info] Loaded applet systray@cinnamon.org in 2 ms
+Gjs-Message: 13:19:44.107: JS LOG: [LookingGlass/info] Loaded applet favorites@cinnamon.org in 3 ms
+Gjs-Message: 13:19:44.116: JS LOG: [LookingGlass/info] Role locked: notifications
+Gjs-Message: 13:19:44.130: JS LOG: [LookingGlass/info] Loaded applet notifications@cinnamon.org in 23 ms
+
+** (at-spi2-registryd:14868): WARNING **: 13:19:44.134: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+
+** (at-spi2-registryd:14868): WARNING **: 13:19:44.134: Unable to register client with session manager
+Gjs-Message: 13:19:44.151: JS LOG: [LookingGlass/info] Loaded applet printers@cinnamon.org in 21 ms
+Gjs-Message: 13:19:44.166: JS LOG: [LookingGlass/info] Loaded applet keyboard@cinnamon.org in 15 ms
+Gjs-Message: 13:19:44.200: JS LOG: [LookingGlass/info] Loaded applet calendar@cinnamon.org in 34 ms
+Cannot register authentication agent: GDBus.Error:org.freedesktop.PolicyKit1.Error.Failed: An authentication agent already exists for the given subject
+Gjs-Message: 13:19:44.209: JS LOG: [LookingGlass/info] Loaded applet cornerbar@cinnamon.org in 9 ms
+Gjs-Message: 13:19:44.229: JS LOG: [LookingGlass/info] Loaded applet xapp-status@cinnamon.org in 20 ms
+Gjs-Message: 13:19:44.229: JS LOG: calendar@cinnamon.org: Calendar events supported.
+Gjs-Message: 13:19:44.246: JS LOG: [LookingGlass/info] Role locked: panellauncher
+Gjs-Message: 13:19:44.246: JS LOG: [LookingGlass/info] Role locked: windowattentionhandler
+Gjs-Message: 13:19:44.249: JS LOG: [LookingGlass/info] Monitor Watch List updated: [0]
+Gjs-Message: 13:19:44.250: JS LOG: [LookingGlass/info] Loaded applet grouped-window-list@cinnamon.org in 20 ms
+Gjs-Message: 13:19:44.277: JS LOG: [LookingGlass/info] Loaded applet power@cinnamon.org in 27 ms
+Nemo-Message: 13:19:44.313: nemo-desktop: session is cinnamon, establishing proxy
+Gjs-Message: 13:19:44.321: JS LOG: [LookingGlass/info] Loaded applet sound@cinnamon.org in 44 ms
+Gjs-Message: 13:19:44.334: JS LOG: [LookingGlass/info] Loaded applet network@cinnamon.org in 13 ms
+blueman-applet 13.19.44 WARNING  PluginManager:150 __load_plugin: Not loading PPPSupport because its conflict has higher priority
+blueman-applet 13.19.44 WARNING  PluginManager:150 __load_plugin: Not loading DhcpClient because its conflict has higher priority
+Gjs-Message: 13:19:44.392: JS LOG: [LookingGlass/info] Loaded applet menu@cinnamon.org in 58 ms
+Gjs-Message: 13:19:44.392: JS LOG: [LookingGlass/info] AppletManager started in 425 ms
+Gjs-Message: 13:19:44.394: JS LOG: [LookingGlass/info] Cinnamon took 539 ms to start
+Gjs-Message: 13:19:44.416: JS LOG: Unknown network device type, is 32
+Gjs-Message: 13:19:44.470: JS LOG: [LookingGlass/info] GPU offload supported: false
+Gjs-Message: 13:19:48.323: JS LOG: Enabling WindowAttentionHandler
+Gjs-Message: 13:20:04.777: JS LOG: [LookingGlass/info] Adding XAppStatusIcon: mintUpdate.py (:1.248/org/x/StatusIcon/Icon)
+blueman-applet 13.20.09 WARNING  DiscvManager:122 update_menuitems: warning: Adapter is None
+Gjs-Message: 13:20:24.472: JS LOG: [LookingGlass/info] Adding XAppStatusIcon: mintreport (:1.251/org/x/StatusIcon/Icon)
+Gjs-Message: 13:20:24.475: JS LOG: [LookingGlass/info] Adding XAppStatusIcon: process-monitor (:1.251/org/x/StatusIcon/Icon_1)
+nouveau: kernel rejected pushbuf: No such device
+nouveau: ch3: krec 0 pushes 1 bufs 12 relocs 0
+nouveau: ch3: buf 00000000 0000000e 00000004 00000004 00000000 0x73f14785c000 0xe20000 0x80000
+nouveau: ch3: buf 00000001 00000006 00000004 00000000 00000004 0x73f15fb03000 0x218000 0x1000
+nouveau: ch3: buf 00000002 00000055 00000004 00000004 00000000 0x73f1303f0000 0x1e80000 0x20000
+nouveau: ch3: buf 00000003 00000018 00000002 00000002 00000002 (nil) 0x1d60000 0x20000
+nouveau: ch3: buf 00000004 00000008 00000002 00000002 00000002 (nil) 0x300000 0xe0000
+nouveau: ch3: buf 00000005 00000041 00000002 00000002 00000000 (nil) 0x1ddb000 0x4000
+nouveau: ch3: buf 00000006 00000013 00000002 00000002 00000000 (nil) 0x268000 0x1000
+nouveau: ch3: buf 00000007 0000000b 00000002 00000002 00000000 (nil) 0xd00000 0x20000
+nouveau: ch3: buf 00000008 0000000a 00000002 00000002 00000002 (nil) 0xc00000 0x100000
+nouveau: ch3: buf 00000009 00000007 00000002 00000002 00000000 (nil) 0x280000 0x80000
+nouveau: ch3: buf 0000000a 00000015 00000002 00000000 00000002 (nil) 0x1060000 0x640000
+nouveau: ch3: buf 0000000b 00000017 00000002 00000000 00000002 (nil) 0x16a0000 0x640000
+nouveau: ch3: psh 00000000 00000052d4 00000054c0
+[0x00000000] HDR 20048100 subch 4 NINC
+	mthd 0400 NVA0B5_OFFSET_IN_UPPER
+		.UPPER = (0x0)
+	mthd 0404 NVA0B5_OFFSET_IN_LOWER
+		.VALUE = (0x1e81000)
+	mthd 0408 NVA0B5_OFFSET_OUT_UPPER
+		.UPPER = (0x0)
+	mthd 040c NVA0B5_OFFSET_OUT_LOWER
+		.VALUE = (0x1d78000)
+
+[0x00000005] HDR 20018106 subch 4 NINC
+	mthd 0418 NVA0B5_LINE_LENGTH_IN
+		.VALUE = (0xd00)
+
+[0x00000007] HDR 200180c0 subch 4 NINC
+	mthd 0300 NVA0B5_LAUNCH_DMA
+		.DATA_TRANSFER_TYPE = NON_PIPELINED
+		.FLUSH_ENABLE = TRUE
+		.SEMAPHORE_TYPE = NONE
+		.INTERRUPT_TYPE = NONE
+		.SRC_MEMORY_LAYOUT = PITCH
+		.DST_MEMORY_LAYOUT = PITCH
+		.MULTI_LINE_ENABLE = FALSE
+		.REMAP_ENABLE = FALSE
+		.BYPASS_L2 = USE_PTE_SETTING
+		.SRC_TYPE = VIRTUAL
+		.DST_TYPE = VIRTUAL
+		.SEMAPHORE_REDUCTION = IMIN
+		.SEMAPHORE_REDUCTION_SIGN = SIGNED
+		.SEMAPHORE_REDUCTION_ENABLE = FALSE
+
+[0x00000009] HDR 200203fd subch 0 NINC
+	mthd 0ff4 NVA097_SET_SURFACE_CLIP_HORIZONTAL
+		.X = (0x0)
+		.WIDTH = (0x640)
+	mthd 0ff8 NVA097_SET_SURFACE_CLIP_VERTICAL
+		.Y = (0x0)
+		.HEIGHT = (0x384)
+
+[0x0000000c] HDR 20090200 subch 0 NINC
+	mthd 0800 NVA097_SET_COLOR_TARGET_A(0)
+		.OFFSET_UPPER = (0x0)
+	mthd 0804 NVA097_SET_COLOR_TARGET_B(0)
+		.OFFSET_LOWER = (0x1060000)
+	mthd 0808 NVA097_SET_COLOR_TARGET_WIDTH(0)
+		.V = (0x640)
+	mthd 080c NVA097_SET_COLOR_TARGET_HEIGHT(0)
+		.V = (0x384)
+	mthd 0810 NVA097_SET_COLOR_TARGET_FORMAT(0)
+		.V = X8R8G8B8
+	mthd 0814 NVA097_SET_COLOR_TARGET_MEMORY(0)
+		.BLOCK_WIDTH = ONE_GOB
+		.BLOCK_HEIGHT = SIXTEEN_GOBS
+		.BLOCK_DEPTH = ONE_GOB
+		.LAYOUT = BLOCKLINEAR
+		.THIRD_DIMENSION_CONTROL = THIRD_DIMENSION_DEFINES_ARRAY_SIZE
+	mthd 0818 NVA097_SET_COLOR_TARGET_THIRD_DIMENSION(0)
+		.V = (0x1)
+	mthd 081c NVA097_SET_COLOR_TARGET_ARRAY_PITCH(0)
+		.V = (0x0)
+	mthd 0820 NVA097_SET_COLOR_TARGET_LAYER(0)
+		.OFFSET = (0x0)
+
+[0x00000016] HDR 200503f8 subch 0 NINC
+	mthd 0fe0 NVA097_SET_ZT_A
+		.OFFSET_UPPER = (0x0)
+	mthd 0fe4 NVA097_SET_ZT_B
+		.OFFSET_LOWER = (0x16a0000)
+	mthd 0fe8 NVA097_SET_ZT_FORMAT
+		.V = S8Z24
+	mthd 0fec NVA097_SET_ZT_BLOCK_SIZE
+		.WIDTH = ONE_GOB
+		.HEIGHT = SIXTEEN_GOBS
+		.DEPTH = ONE_GOB
+	mthd 0ff0 NVA097_SET_ZT_ARRAY_PITCH
+		.V = (0x0)
+
+[0x0000001c] HDR 2001054e subch 0 NINC
+	mthd 1538 NVA097_SET_ZT_SELECT
+		.TARGET_COUNT = (0x1)
+
+[0x0000001e] HDR 2003048a subch 0 NINC
+	mthd 1228 NVA097_SET_ZT_SIZE_A
+		.WIDTH = (0x640)
+	mthd 122c NVA097_SET_ZT_SIZE_B
+		.HEIGHT = (0x384)
+	mthd 1230 NVA097_SET_ZT_SIZE_C
+		.THIRD_DIMENSION = (0x1)
+		.CONTROL = ARRAY_SIZE_IS_ONE
+
+[0x00000022] HDR 200105e7 subch 0 NINC
+	mthd 179c NVA097_SET_ZT_LAYER
+		.OFFSET = (0x0)
+
+[0x00000024] HDR 20010487 subch 0 NINC
+	mthd 121c NVA097_SET_CT_SELECT
+		.TARGET_COUNT = (0x1)
+		.TARGET0 = (0x0)
+		.TARGET1 = (0x1)
+		.TARGET2 = (0x2)
+		.TARGET3 = (0x3)
+		.TARGET4 = (0x4)
+		.TARGET5 = (0x5)
+		.TARGET6 = (0x6)
+		.TARGET7 = (0x7)
+
+[0x00000026] HDR 80000574 subch 0 IMMD
+	mthd 15d0 NVA097_SET_ANTI_ALIAS
+		.SAMPLES = MODE_1X1
+
+[0x00000027] HDR 80000671 subch 0 IMMD
+	mthd 19c4 NVA097_SET_LOGIC_OP
+		.ENABLE = FALSE
+
+[0x00000028] HDR 800004b9 subch 0 IMMD
+	mthd 12e4 NVA097_SET_BLEND_STATE_PER_TARGET
+		.ENABLE = FALSE
+
+[0x00000029] HDR 80000e04 subch 0 IMMD
+	mthd 3810 NVA097_CALL_MME_MACRO(2)
+		.V = (0x0)
+
+[0x0000002a] HDR 800103e4 subch 0 IMMD
+	mthd 0f90 NVA097_SET_SINGLE_CT_WRITE_CONTROL
+		.ENABLE = TRUE
+
+[0x0000002b] HDR 20010680 subch 0 NINC
+	mthd 1a00 NVA097_SET_CT_WRITE(0)
+		.R_ENABLE = TRUE
+		.G_ENABLE = TRUE
+		.B_ENABLE = TRUE
+		.A_ENABLE = TRUE
+
+[0x0000002d] HDR 2001054f subch 0 NINC
+	mthd 153c NVA097_SET_ANTI_ALIAS_ALPHA_CONTROL
+		.ALPHA_TO_COVERAGE = DISABLE
+		.ALPHA_TO_ONE = DISABLE
+
+[0x0000002f] HDR 20010810 subch 0 NINC
+	mthd 2040 NVA097_SET_PIPELINE_SHADER(1)
+		.ENABLE = TRUE
+		.TYPE = VERTEX
+
+[0x00000031] HDR 20010811 subch 0 NINC
+	mthd 2044 NVA097_SET_PIPELINE_PROGRAM(1)
+		.OFFSET = (0x7f0b0)
+
+[0x00000033] HDR 20010813 subch 0 NINC
+	mthd 204c NVA097_SET_PIPELINE_REGISTER_COUNT(1)
+		.V = (0x7)
+
+[0x00000035] HDR 800101d5 subch 0 IMMD
+	mthd 0754 NVA097_SET_HYBRID_ANTI_ALIAS_CONTROL
+		.PASSES = (0x1)
+		.CENTROID = PER_FRAGMENT
+
+[0x00000036] HDR 20010850 subch 0 NINC
+	mthd 2140 NVA097_SET_PIPELINE_SHADER(5)
+		.ENABLE = TRUE
+		.TYPE = PIXEL
+
+[0x00000038] HDR 20010851 subch 0 NINC
+	mthd 2144 NVA097_SET_PIPELINE_PROGRAM(5)
+		.OFFSET = (0x7eeb0)
+
+[0x0000003a] HDR 20010853 subch 0 NINC
+	mthd 214c NVA097_SET_PIPELINE_REGISTER_COUNT(5)
+		.V = (0x4)
+
+[0x0000003c] HDR 200200d8 subch 0 NINC
+	mthd 0360 NVA097_SET_SUBTILING_PERF_KNOB_A
+		.FRACTION_OF_SPM_REGISTER_FILE_PER_SUBTILE = (0x10)
+		.FRACTION_OF_SPM_PIXEL_OUTPUT_BUFFER_PER_SUBTILE = (0x40)
+		.FRACTION_OF_SPM_TRIANGLE_RAM_PER_SUBTILE = (0x16)
+		.FRACTION_OF_MAX_QUADS_PER_SUBTILE = (0x20)
+	mthd 0364 NVA097_SET_SUBTILING_PERF_KNOB_B
+		.FRACTION_OF_MAX_PRIMITIVES_PER_SUBTILE = (0x20)
+
+[0x0000003f] HDR 2001065b subch 0 NINC
+	mthd 196c NVA097_SET_ZCULL_BOUNDS
+		.Z_MIN_UNBOUNDED_ENABLE = FALSE
+		.Z_MAX_UNBOUNDED_ENABLE = FALSE
+
+[0x00000041] HDR 200308e0 subch 0 NINC
+	mthd 2380 NVA097_SET_CONSTANT_BUFFER_SELECTOR_A
+		.SIZE = (0x10000)
+	mthd 2384 NVA097_SET_CONSTANT_BUFFER_SELECTOR_B
+		.ADDRESS_UPPER = (0x0)
+	mthd 2388 NVA097_SET_CONSTANT_BUFFER_SELECTOR_C
+		.ADDRESS_LOWER = (0x300000)
+
+[0x00000045] HDR a01108e3 subch 0 1INC
+	mthd 238c NVA097_LOAD_CONSTANT_BUFFER_OFFSET
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x3f796a51)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x3fddb3d7)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0xbf8067dd)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0xbf800000)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0xbe4d1fe4)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x0)
+
+[0x00000057] HDR 20030458 subch 0 NINC
+	mthd 1160 NVA097_SET_VERTEX_ATTRIBUTE_A(0)
+		.STREAM = (0x0)
+		.SOURCE = ACTIVE
+		.OFFSET = (0x0)
+		.COMPONENT_BIT_WIDTHS = R32_G32_B32
+		.NUMERICAL_TYPE = NUM_FLOAT
+		.SWAP_R_AND_B = FALSE
+	mthd 1164 NVA097_SET_VERTEX_ATTRIBUTE_A(1)
+		.STREAM = (0x1)
+		.SOURCE = ACTIVE
+		.OFFSET = (0x0)
+		.COMPONENT_BIT_WIDTHS = R8_G8_B8_A8
+		.NUMERICAL_TYPE = NUM_UNORM
+		.SWAP_R_AND_B = FALSE
+	mthd 1168 NVA097_SET_VERTEX_ATTRIBUTE_A(2)
+		.STREAM = (0x0)
+		.SOURCE = INACTIVE
+		.OFFSET = (0x0)
+		.COMPONENT_BIT_WIDTHS = R32
+		.NUMERICAL_TYPE = NUM_FLOAT
+		.SWAP_R_AND_B = FALSE
+
+[0x0000005b] HDR 80000708 subch 0 IMMD
+	mthd 1c20 NVA097_SET_VERTEX_STREAM_A_FORMAT(2)
+		.STRIDE = (0x0)
+		.ENABLE = FALSE
+
+[0x0000005c] HDR 20030700 subch 0 NINC
+	mthd 1c00 NVA097_SET_VERTEX_STREAM_A_FORMAT(0)
+		.STRIDE = (0x20)
+		.ENABLE = TRUE
+	mthd 1c04 NVA097_SET_VERTEX_STREAM_A_LOCATION_A(0)
+		.OFFSET_UPPER = (0x0)
+	mthd 1c08 NVA097_SET_VERTEX_STREAM_A_LOCATION_B(0)
+		.OFFSET_LOWER = (0x1d78000)
+
+[0x00000060] HDR 200207c0 subch 0 NINC
+	mthd 1f00 NVA097_SET_VERTEX_STREAM_LIMIT_A_A(0)
+		.UPPER = (0x0)
+	mthd 1f04 NVA097_SET_VERTEX_STREAM_LIMIT_A_B(0)
+		.LOWER = (0x1d7f3ff)
+
+[0x00000063] HDR 20030704 subch 0 NINC
+	mthd 1c10 NVA097_SET_VERTEX_STREAM_A_FORMAT(1)
+		.STRIDE = (0x20)
+		.ENABLE = TRUE
+	mthd 1c14 NVA097_SET_VERTEX_STREAM_A_LOCATION_A(1)
+		.OFFSET_UPPER = (0x0)
+	mthd 1c18 NVA097_SET_VERTEX_STREAM_A_LOCATION_B(1)
+		.OFFSET_LOWER = (0x1d7800c)
+
+[0x00000067] HDR 200207c2 subch 0 NINC
+	mthd 1f08 NVA097_SET_VERTEX_STREAM_LIMIT_A_A(1)
+		.UPPER = (0x0)
+	mthd 1f0c NVA097_SET_VERTEX_STREAM_LIMIT_A_B(1)
+		.LOWER = (0x1d7f3ff)
+
+[0x0000006a] HDR 20010573 subch 0 NINC
+	mthd 15cc NVA097_SET_RT_LAYER
+		.V = (0x0)
+		.CONTROL = V_SELECTS_LAYER
+
+[0x0000006c] HDR 200308e0 subch 0 NINC
+	mthd 2380 NVA097_SET_CONSTANT_BUFFER_SELECTOR_A
+		.SIZE = (0x10000)
+	mthd 2384 NVA097_SET_CONSTANT_BUFFER_SELECTOR_B
+		.ADDRESS_UPPER = (0x0)
+	mthd 2388 NVA097_SET_CONSTANT_BUFFER_SELECTOR_C
+		.ADDRESS_LOWER = (0x3a0000)
+
+[0x00000070] HDR a00308e3 subch 0 1INC
+	mthd 238c NVA097_LOAD_CONSTANT_BUFFER_OFFSET
+		.V = (0x1a0)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x3f000000)
+	mthd 2390 NVA097_LOAD_CONSTANT_BUFFER(0)
+		.V = (0x3f000000)
+
+[0x00000074] HDR 8000050b subch 0 IMMD
+	mthd 142c NVA097_INVALIDATE_DA_DMA_CACHE
+		.V = (0x0)
+
+[0x00000075] HDR 20010586 subch 0 NINC
+	mthd 1618 NVA097_BEGIN
+		.OP = TRIANGLE_FAN
+		.PRIMITIVE_ID = FIRST
+		.INSTANCE_ID = FIRST
+		.SPLIT_MODE = NORMAL_BEGIN_NORMAL_END
+
+[0x00000077] HDR 2002035d subch 0 NINC
+	mthd 0d74 NVA097_SET_VERTEX_ARRAY_START
+		.V = (0x0)
+	mthd 0d78 NVA097_DRAW_VERTEX_ARRAY
+		.COUNT = (0x4)
+
+[0x0000007a] HDR 80000585 subch 0 IMMD
+	mthd 1614 NVA097_END
+		.V = (0x0)
+
+nouveau: kernel rejected pushbuf: No such device
+nouveau: ch3: krec 0 pushes 1 bufs 0 relocs 0
+/usr/bin/cinnamon-launcher:82: DeprecationWarning: This process (pid=14915) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.fb_pid = os.fork()
+
+(nm-applet:17148): GLib-GIO-WARNING **: 13:35:02.913: unable to send notifications through org.freedesktop.Notifications: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+Unable to open desktop file /usr/share/applications/mate-terminal.desktop for panel launcher: No such file or directory
+Unable to open desktop file /usr/share/applications/caja-browser.desktop for panel launcher: No such file or directory
+
+(csd-power:14852): CinnamonDesktop-WARNING **: 13:36:21.251: Error setting property 'PowerSaveMode' on interface org.cinnamon.Muffin.DisplayConfig: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.cinnamon.Muffin.DisplayConfig was not provided by any .service files (g-dbus-error-quark, 2)
+
+(csd-power:14852): CinnamonDesktop-WARNING **: 13:39:42.585: Error setting property 'PowerSaveMode' on interface org.cinnamon.Muffin.DisplayConfig: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.cinnamon.Muffin.DisplayConfig was not provided by any .service files (g-dbus-error-quark, 2)
+
+(csd-power:14852): CinnamonDesktop-WARNING **: 14:28:43.005: Error setting property 'PowerSaveMode' on interface org.cinnamon.Muffin.DisplayConfig: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.cinnamon.Muffin.DisplayConfig was not provided by any .service files (g-dbus-error-quark, 2)
+
+(csd-power:14852): CinnamonDesktop-WARNING **: 17:04:30.603: Error setting property 'PowerSaveMode' on interface org.cinnamon.Muffin.DisplayConfig: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.cinnamon.Muffin.DisplayConfig was not provided by any .service files (g-dbus-error-quark, 2)
+
+(csd-power:14852): CinnamonDesktop-WARNING **: 17:45:55.819: Error setting property 'PowerSaveMode' on interface org.cinnamon.Muffin.DisplayConfig: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.cinnamon.Muffin.DisplayConfig was not provided by any .service files (g-dbus-error-quark, 2)

@@ -1,0 +1,9 @@
+2025/08/05-05:12:55.710 4 Reusing MANIFEST /home/guest/.config/google-chrome/Default/Local Storage/leveldb/MANIFEST-000001
+2025/08/05-05:12:55.725 4 Recovering log #8
+2025/08/05-05:12:55.728 4 Reusing old log /home/guest/.config/google-chrome/Default/Local Storage/leveldb/000008.log 
+2025/08/05-13:13:13.895 8 Level-0 table #12: started
+2025/08/05-13:13:14.005 8 Level-0 table #12: 41851 bytes OK
+2025/08/05-13:13:14.047 8 Delete type=0 #8
+2025/08/05-13:23:13.644 5 Level-0 table #14: started
+2025/08/05-13:23:13.651 5 Level-0 table #14: 16492 bytes OK
+2025/08/05-13:23:13.654 5 Delete type=0 #11

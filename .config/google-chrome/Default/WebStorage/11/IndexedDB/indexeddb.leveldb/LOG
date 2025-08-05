@@ -1,0 +1,6 @@
+2025/08/04-13:50:06.498 3b55 Creating DB /home/guest/.config/google-chrome/Default/WebStorage/11/IndexedDB/indexeddb.leveldb since it was missing.
+2025/08/04-13:50:06.506 3b55 Reusing MANIFEST /home/guest/.config/google-chrome/Default/WebStorage/11/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/08/04-13:50:49.412 3b56 Level-0 table #5: started
+2025/08/04-13:50:49.415 3b56 Level-0 table #5: 1248 bytes OK
+2025/08/04-13:50:49.418 3b56 Delete type=0 #3
+2025/08/04-13:50:49.418 3b56 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

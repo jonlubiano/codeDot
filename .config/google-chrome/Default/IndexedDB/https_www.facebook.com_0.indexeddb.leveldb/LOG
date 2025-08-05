@@ -1,0 +1,51 @@
+2025/08/05-13:16:35.566 956 Reusing MANIFEST /home/guest/.config/google-chrome/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/05-13:16:35.566 956 Recovering log #3
+2025/08/05-13:16:35.578 956 Reusing old log /home/guest/.config/google-chrome/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/000003.log 
+2025/08/05-13:16:36.217 956 Level-0 table #5: started
+2025/08/05-13:16:36.226 956 Level-0 table #5: 527985 bytes OK
+2025/08/05-13:16:36.229 956 Delete type=0 #3
+2025/08/05-13:16:36.230 956 Manual compaction at level-0 from '\x00\x13\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/05-13:20:00.362 957 Level-0 table #7: started
+2025/08/05-13:20:00.382 957 Level-0 table #7: 1230086 bytes OK
+2025/08/05-13:20:00.386 957 Delete type=0 #4
+2025/08/05-13:20:02.020 957 Level-0 table #9: started
+2025/08/05-13:20:02.039 957 Level-0 table #9: 1299251 bytes OK
+2025/08/05-13:20:02.043 957 Delete type=0 #6
+2025/08/05-13:20:02.054 958 Compacting 1@0 + 1@1 files
+2025/08/05-13:20:02.079 958 Generated table #10@0: 39095 keys, 1081675 bytes
+2025/08/05-13:20:02.080 958 Compacted 1@0 + 1@1 files => 1081675 bytes
+2025/08/05-13:20:02.083 958 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/05-13:20:02.084 958 Delete type=2 #7
+2025/08/05-13:20:02.084 958 Delete type=2 #9
+2025/08/05-13:20:03.674 956 Level-0 table #12: started
+2025/08/05-13:20:03.703 956 Level-0 table #12: 1321909 bytes OK
+2025/08/05-13:20:03.707 956 Delete type=0 #8
+2025/08/05-13:20:03.722 957 Compacting 1@0 + 1@1 files
+2025/08/05-13:20:03.766 957 Generated table #13@0: 57113 keys, 1596830 bytes
+2025/08/05-13:20:03.766 957 Compacted 1@0 + 1@1 files => 1596830 bytes
+2025/08/05-13:20:03.770 957 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/05-13:20:03.770 957 Delete type=2 #12
+2025/08/05-13:20:03.770 957 Delete type=2 #10
+2025/08/05-13:20:04.788 957 Compacting 1@1 + 1@2 files
+2025/08/05-13:20:04.823 957 Generated table #14@1: 24834 keys, 1517968 bytes
+2025/08/05-13:20:04.823 957 Compacted 1@1 + 1@2 files => 1517968 bytes
+2025/08/05-13:20:04.827 957 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/05-13:20:04.827 957 Delete type=2 #5
+2025/08/05-13:20:04.827 957 Delete type=2 #13
+2025/08/05-13:20:05.695 957 Level-0 table #16: started
+2025/08/05-13:20:05.716 957 Level-0 table #16: 1235218 bytes OK
+2025/08/05-13:20:05.719 957 Delete type=0 #11
+2025/08/05-13:20:06.263 956 Compacting 1@1 + 1@2 files
+2025/08/05-13:20:06.306 956 Generated table #17@1: 34916 keys, 1929624 bytes
+2025/08/05-13:20:06.306 956 Compacted 1@1 + 1@2 files => 1929624 bytes
+2025/08/05-13:20:06.308 956 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/05-13:20:06.308 956 Delete type=2 #14
+2025/08/05-13:20:06.308 956 Delete type=2 #16
+2025/08/05-13:20:08.539 957 Level-0 table #19: started
+2025/08/05-13:20:08.569 957 Level-0 table #19: 1157653 bytes OK
+2025/08/05-13:20:08.573 957 Delete type=0 #15
+2025/08/05-13:20:08.706 957 Compacting 1@1 + 1@2 files
+2025/08/05-13:20:08.745 957 Generated table #20@1: 48313 keys, 2192099 bytes
+2025/08/05-13:20:08.751 957 Generated table #21@1: 3080 keys, 253707 bytes
+2025/08/05-13:20:08.751 957 Compacted 1@1 + 1@2 files => 2445806 bytes
+2025/08/05-13:20:08.754 957 compacted to: files[ 0 0 2 0 0 0 0 ]

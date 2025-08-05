@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/guest/Downloads/platform-tools-latest-linux.zip" added="2025-08-04T03:10:47.491597Z" modified="2025-08-04T03:17:40.633073Z" visited="2025-08-04T03:10:47.491597Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-08-04T03:10:47.491598Z" count="1"/>
+          <bookmark:application name="File Roller" exec="&apos;file-roller&apos;" modified="2025-08-04T03:17:40.633072Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/guest/Downloads/Document%201.pdf" added="2025-08-04T03:33:41.342433Z" modified="2025-08-04T03:33:41.342437Z" visited="2025-08-04T03:33:41.342434Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-08-04T03:33:41.342435Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/guest/Downloads/Document%201-1.pdf" added="2025-08-04T03:34:01.379807Z" modified="2025-08-04T03:34:01.379811Z" visited="2025-08-04T03:34:01.379807Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-08-04T03:34:01.379809Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/guest/Downloads/58a3a2b1-bc8f-4e8c-96bb-aa3ef24d0d49.jpeg" added="2025-08-05T05:20:31.087465Z" modified="2025-08-05T05:21:19.085072Z" visited="2025-08-05T05:20:31.087466Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2025-08-05T05:21:19.085071Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/guest/Downloads/be33c92e-de06-4fbd-96bd-d6b990b0b8c1.jpeg" added="2025-08-05T05:20:50.103528Z" modified="2025-08-05T05:20:50.109424Z" visited="2025-08-05T05:20:50.103529Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2025-08-05T05:20:50.109423Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
